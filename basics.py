@@ -1,3 +1,5 @@
+from functions import average_price
+
 fuel_type = "RON95"
 prices = [4.42, 4.27, 3.87, 2, 2.05]
 latest_prices = {
@@ -15,3 +17,10 @@ for price in prices:
 
 for fueltype, price in latest_prices.items():
     print(f"{fueltype}: RM{price:.2f}")
+
+average = average_price(prices)
+print(f"Average price: RM{average:.2f}")
+
+empty_list = []
+average_empty = average_price(empty_list)
+print(average_empty)
